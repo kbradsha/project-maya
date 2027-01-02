@@ -31,6 +31,7 @@ with <b><a href="https://github.com/needmorevram">@needmorevram</a></b></p>
 <a href="https://buymeacoffee.com/peasantsmith"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge" alt="Buy Me A Coffee" height="32"></a><br>
 <sub>Project Maya is free. If it runs well on your PC, sponsoring it pays for the test hardware and the work on it.</sub></p>
 
+This is a backup of version 1.2.48 of Project Maya.  It supports more models than the current version 2.0.0.  It also has a GPU vision tower for Qwen4-35B at this version pull request.
 Maya runs inference locally. Depending on the model, it can use GPU memory, system RAM, and a fast NVMe SSD, with NVIDIA (1 to 16 GPUs), AMD, Intel Arc (preview), Windows, and experimental Apple Silicon support. Remote clients and optional external tools can send data outside your PC.
 
 - **Speed:** Users measured GLM-5.3-Flash at 81 tokens/s on one RTX PRO 6000 and 148.6 tokens/s on two RTX 5090s plus a 48 GB RTX 4090 with DFlash2. [See the setups](#how-fast-is-it).
